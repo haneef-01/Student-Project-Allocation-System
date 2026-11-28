@@ -15,3 +15,11 @@ THREE_STUDENTS = {
     "lecturer_capacity": {"l1": 1, "l2": 1},
     "lecturer_prefs": {"l1": ["p1", "p2"], "l2": ["p3"]},
 }
+
+SWAP = {
+    "student_prefs": {"s1": ["p2", "p1"], "s2": ["p1", "p2"]},
+    "project_capacity": {"p1": 1, "p2": 1},
+    "project_lecturer": {"p1": "l1", "p2": "l2"},
+    "lecturer_capacity": {"l1": 1, "l2": 1},
+    "lecturer_prefs": {"l1": ["p1"], "l2": ["p2"]},
+}

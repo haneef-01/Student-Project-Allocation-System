@@ -69,3 +69,11 @@
 - Is a random order of students with a fixed seed an acceptable tie-break?
 - What is the TP1 report deadline: 11 December, or a January date? The page says 18 January 2026, which looks like a typo.
 - Do I need a separate Project Plan document?
+
+- ## 2026-12-01: Decision: how I evaluate the allocation
+- What: compare the paper's algorithm (spa-p-approx) with first-come-first-served and random allocation on generated rounds of 500 students and 50 supervisors, averaged over 100 random seeds. Measures: students placed, first choices, average position of the project in the supervisor's ranking, and blocking pairs.
+- Alternatives considered: judging on a single instance; measuring only the students' side
+- Why: one instance was misleading. On it the stable algorithm placed 479 students against 482 for random, but over 100 rounds they place the same number. Supervisors have preferences in this problem too, so I measure their side as well. Every random choice uses a fixed seed, so anyone can reproduce the numbers.
+- Findings: the stable algorithm leaves 0 blocking pairs. The baselines leave about 7 per round when supervisors have spare capacity, rising to about 86 when capacity is tight. As capacity tightens, supervisors get better-ranked projects (3.47 down to 3.15, lower is better), but students get fewer first choices (262 against 283 at the tightest setting).
+- Limits: the preferences are generated, not real, so real student choices may behave differently.
+- Report section it feeds: Evaluation / Progress
